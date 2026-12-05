@@ -1,9 +1,11 @@
 import SwiftUI
+import UIKit
 
 struct ContentView: View {
     @EnvironmentObject var store: AppStore
     @Environment(\.scenePhase) private var phase
     @State private var focusStart: String?
+    @State private var showKey = false
 
     var body: some View {
         TimelineView(.everyMinute) { tl in
@@ -30,6 +32,11 @@ struct ContentView: View {
             }
         }
         .onChange(of: store.selected) { _, _ in focusStart = nil }
+        .onAppear { if store.needsKey { showKey = true } }
+        .sheet(isPresented: $showKey) {
+            KeySheet().environmentObject(store)
+                .interactiveDismissDisabled(store.needsKey)
+        }
     }
 
     // MARK: Header
@@ -44,8 +51,13 @@ struct ContentView: View {
                 .padding(.horizontal, 12).padding(.vertical, 7)
                 .background(TT.ink, in: RoundedRectangle(cornerRadius: 10))
                 .foregroundStyle(TT.bg)
-            Text(store.syncText)
-                .font(.footnote).foregroundStyle(TT.mute)
+            HStack {
+                Text(store.syncText)
+                    .font(.footnote).foregroundStyle(TT.mute)
+                Spacer()
+                Button("App key") { showKey = true }
+                    .font(.footnote.weight(.semibold))
+            }
         }
     }
 
@@ -180,5 +192,55 @@ struct ContentView: View {
         .padding(.vertical, 10)
         .padding(.horizontal, isNow ? 8 : 0)
         .background(isNow ? TT.accent.opacity(0.14) : .clear, in: RoundedRectangle(cornerRadius: 10))
+    }
+}
+
+
+/// Asked once: the private app key that links this phone to the sync server.
+struct KeySheet: View {
+    @EnvironmentObject var store: AppStore
+    @Environment(\.dismiss) private var dismiss
+    @State private var key = ""
+    @State private var message: String?
+    @State private var busy = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Text("Connect your timetable")
+                .font(.system(size: 28, weight: .bold, design: .rounded))
+            Text("Paste the app key from your chat with Claude. You only do this once. It lets your ticks sync with your widgets and with Claude.")
+                .foregroundStyle(TT.mute)
+            TextField("App key", text: $key)
+                .textInputAutocapitalization(.never)
+                .autocorrectionDisabled()
+                .font(.system(.body, design: .monospaced))
+                .padding(12)
+                .background(TT.panel, in: RoundedRectangle(cornerRadius: 10))
+            HStack {
+                Button("Paste") { if let s = UIPasteboard.general.string { key = s } }
+                    .buttonStyle(.bordered)
+                Spacer()
+                Button {
+                    busy = true
+                    Task {
+                        message = await store.saveKey(key)
+                        busy = false
+                        if message == nil { dismiss() }
+                    }
+                } label: {
+                    if busy { ProgressView() } else { Text("Save and connect").bold() }
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(key.trimmingCharacters(in: .whitespaces).isEmpty || busy)
+            }
+            if let m = message {
+                Text(m).font(.footnote).foregroundStyle(.red)
+            }
+            Spacer()
+        }
+        .padding(24)
+        .background(TT.bg.ignoresSafeArea())
+        .foregroundStyle(TT.ink)
+        .preferredColorScheme(.dark)
     }
 }

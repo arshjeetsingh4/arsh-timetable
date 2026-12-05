@@ -14,13 +14,16 @@ Server address: `https://arsh-timetable.vercel.app` (set in `.github/workflows/i
 | Where | Name | Value |
 |---|---|---|
 | Vercel → Environment Variables | `APP_TOKEN` | your private app key |
-| GitHub → Settings → Secrets → Actions | `TT_API_TOKEN` | the same app key |
 
 Neon is added from the Vercel project's **Storage** tab; it sets `DATABASE_URL` by itself. The `ticks` table is created on first use.
 
 ## Install on iPhone
 
-Run **Actions → Build iPhone app** (or push to `main`). Download `Timetable.ipa` from the newest release, open it on the iPhone and share it to AltStore or SideStore. With a free Apple ID the app must be refreshed every 7 days.
+In AltStore or SideStore, add this source:
+
+`https://github.com/arshjeetsingh4/arsh-timetable/releases/latest/download/source.json`
+
+Then install **Timetable** from it. On first open, paste your app key (it is never built into the app file, so this public repo holds no secrets). With a free Apple ID the app must be refreshed every 7 days.
 
 ## Claude
 

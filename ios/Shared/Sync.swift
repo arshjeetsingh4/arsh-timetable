@@ -20,8 +20,17 @@ enum Shared {
         return s
     }
 
+    /// The private app key. Saved on the phone the first time the app opens (never built into the app file).
     static var token: String {
-        ((Bundle.main.object(forInfoDictionaryKey: "TTApiToken") as? String) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        let saved = defaults.string(forKey: "apiToken") ?? UserDefaults.standard.string(forKey: "apiToken")
+        let built = Bundle.main.object(forInfoDictionaryKey: "TTApiToken") as? String
+        return (saved ?? built ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    static func saveToken(_ key: String) {
+        let k = key.trimmingCharacters(in: .whitespacesAndNewlines)
+        defaults.set(k, forKey: "apiToken")
+        UserDefaults.standard.set(k, forKey: "apiToken")
     }
 
     static var configured: Bool { apiBase.hasPrefix("https://") && !token.isEmpty }

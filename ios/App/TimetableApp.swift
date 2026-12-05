@@ -57,6 +57,25 @@ final class AppStore: ObservableObject {
 
     func reloadLocal() { ticks = TickSync.all() }
 
+    var needsKey: Bool { Shared.token.isEmpty }
+
+    /// Saves the key, then checks it against the server. Returns nil if it works, else a short reason.
+    func saveKey(_ key: String) async -> String? {
+        Shared.saveToken(key)
+        guard Shared.configured, let url = URL(string: Shared.apiBase + "/api/ticks?from=2026-12-01&to=2026-12-01") else {
+            return "That key looks empty."
+        }
+        var r = URLRequest(url: url, timeoutInterval: 10)
+        r.setValue("Bearer \(Shared.token)", forHTTPHeaderField: "Authorization")
+        guard let result = try? await URLSession.shared.data(for: r) else { return "Couldn't reach the server. Check your internet." }
+        let code = (result.1 as? HTTPURLResponse)?.statusCode ?? 0
+        if code == 401 { Shared.saveToken(""); return "That key isn't right. Copy it again from the chat." }
+        if code != 200 { return "The server answered \(code). Try again in a minute." }
+        objectWillChange.send()
+        await sync()
+        return nil
+    }
+
     func sync() async {
         guard !syncing else { return }
         syncing = true
