@@ -6,6 +6,10 @@ struct DialView: View {
     let blocks: [Block]
     let nowMinutes: Int?
     let focus: Block?
+    /// Today only: the live time, shown big in the middle of the dial.
+    var now: Date? = nil
+    /// True when the person tapped a block, so the middle shows that block instead of the clock.
+    var picked: Bool = false
 
     var body: some View {
         ZStack {
@@ -23,6 +27,22 @@ struct DialView: View {
                 }
                 ctx.fill(circle(c, ri - 2), with: .color(Color(red: 0.07, green: 0.08, blue: 0.10)))
 
+                // Hour numbers, like a 24-hour watch: every 3 hours, with AM/PM at 12.
+                let labelR = ri - 30
+                for h in stride(from: 0, to: 24, by: 3) {
+                    let label: String
+                    switch h {
+                    case 0: label = "12 AM"
+                    case 12: label = "12 PM"
+                    default: label = "\(h % 12)"
+                    }
+                    let big = h % 6 == 0
+                    let text = Text(label)
+                        .font(.system(size: big ? (h % 12 == 0 ? 12 : 15) : 13, weight: big ? .bold : .semibold, design: .rounded))
+                        .foregroundColor(Color(white: big ? 0.92 : 0.7))
+                    ctx.draw(text, at: point(c, labelR, angle(h * 60)), anchor: .center)
+                }
+
                 for h in 0..<24 {
                     let a = angle(h * 60)
                     let len: CGFloat = h % 6 == 0 ? 13 : 6
@@ -35,32 +55,51 @@ struct DialView: View {
                 if let n = nowMinutes {
                     let a = angle(n)
                     var hand = Path()
-                    hand.move(to: point(c, -14, a))
+                    // A pointer on the ring, so the live time in the middle stays clear.
+                    hand.move(to: point(c, ri - 20, a))
                     hand.addLine(to: point(c, R + 2, a))
-                    ctx.stroke(hand, with: .color(.white), style: StrokeStyle(lineWidth: 3, lineCap: .round))
-                    ctx.fill(circle(c, 6), with: .color(.white))
+                    ctx.stroke(hand, with: .color(.white), style: StrokeStyle(lineWidth: 3.5, lineCap: .round))
                     ctx.fill(circle(point(c, R + 2, a), 6), with: .color(.white))
                     ctx.fill(circle(point(c, R + 2, a), 4), with: .color(TT.accent))
                 }
             }
-            if let f = focus {
-                VStack(spacing: 4) {
-                    Text(nowMinutes.map { $0 >= f.startMin && $0 < f.endMin } == true ? "Right now" : plan.category(f.cat).name)
-                        .font(.footnote).foregroundStyle(TT.mute)
-                    Text(f.title)
-                        .font(.system(size: 22, weight: .bold, design: .rounded))
-                        .multilineTextAlignment(.center)
-                        .lineLimit(3)
-                        .minimumScaleFactor(0.7)
-                    Text("\(TT.clock(f.startMin)) to \(TT.clock(f.endMin))")
-                        .font(.footnote.weight(.semibold)).foregroundStyle(Color(white: 0.8))
-                }
+            center
                 .foregroundStyle(.white)
-                .frame(maxWidth: 170)
-            }
+                .frame(maxWidth: 150)
         }
         .aspectRatio(1, contentMode: .fit)
         .accessibilityElement(children: .combine)
+    }
+
+    @ViewBuilder
+    private var center: some View {
+        let showClock = now != nil && !picked
+        VStack(spacing: 3) {
+            if showClock, let now = now {
+                Text(now, format: .dateTime.hour().minute())
+                    .font(.system(size: 34, weight: .bold, design: .rounded))
+                    .monospacedDigit()
+                    .minimumScaleFactor(0.7)
+                    .lineLimit(1)
+                if let f = focus, let n = nowMinutes, n >= f.startMin && n < f.endMin {
+                    HStack(spacing: 5) {
+                        Circle().fill(plan.color(f.cat)).frame(width: 7, height: 7)
+                        Text(f.title).font(.footnote.weight(.semibold)).lineLimit(2)
+                    }
+                    .multilineTextAlignment(.center)
+                    Text("\(f.endMin - n) min left").font(.caption).foregroundStyle(Color(white: 0.7))
+                }
+            } else if let f = focus {
+                Text(plan.category(f.cat).name).font(.caption).foregroundStyle(Color(white: 0.7))
+                Text(f.title)
+                    .font(.system(size: 19, weight: .bold, design: .rounded))
+                    .multilineTextAlignment(.center)
+                    .lineLimit(3)
+                    .minimumScaleFactor(0.7)
+                Text("\(TT.clock(f.startMin)) to \(TT.clock(f.endMin))")
+                    .font(.caption.weight(.semibold)).foregroundStyle(Color(white: 0.8))
+            }
+        }
     }
 
     private func angle(_ minutes: Int) -> Double { Double(minutes) / 1440 * 2 * .pi - .pi / 2 }

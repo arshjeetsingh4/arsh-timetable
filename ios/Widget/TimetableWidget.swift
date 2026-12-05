@@ -112,12 +112,13 @@ struct TickButton: View {
     let block: Block
     let done: Bool
     var size: CGFloat = 26
+    var tint: Color = .white
 
     var body: some View {
         Button(intent: ToggleTickIntent(date: date, start: block.startMin)) {
             Image(systemName: done ? "checkmark.circle.fill" : "circle")
-                .font(.system(size: size))
-                .foregroundStyle(done ? Color.white : Color.white.opacity(0.55))
+                .font(.system(size: size, weight: .regular))
+                .foregroundStyle(done ? tint : tint.opacity(0.9))
         }
         .buttonStyle(.plain)
     }
@@ -198,34 +199,65 @@ struct MediumView: View {
     }
 }
 
+/// Looks like Apple's Reminders widget: a title, a big count, and a list of tickable rows.
 struct LargeView: View {
     let s: DaySnap
-    var rows: [Block] {
-        let startAt = s.current?.startMin ?? 0
-        return Array(s.tasks.filter { $0.endMin > startAt }.prefix(8))
+    private let maxRows = 9
+
+    private var rows: [Block] {
+        let from = s.current?.startMin ?? 0
+        return Array(s.tasks.filter { $0.endMin > from }.prefix(maxRows))
     }
+    private var remaining: Int { s.tasks.count - s.done }
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack {
-                Text("\(s.weekday)\(s.label.isEmpty ? "" : ", \(s.label)")").font(.headline)
-                Spacer()
-                Text("\(s.done)/\(s.tasks.count) done").font(.caption).foregroundStyle(.white.opacity(0.6))
-            }
-            ForEach(rows, id: \.self) { b in
-                let isNow = s.current == b
-                HStack(spacing: 8) {
-                    TickButton(date: s.date, block: b, done: s.doneStarts.contains(b.startMin), size: 22)
-                    Text(TT.clock(b.startMin)).font(.caption.weight(.semibold)).monospacedDigit()
-                        .frame(width: 62, alignment: .leading)
-                        .foregroundStyle(.white.opacity(0.75))
-                    Circle().fill(s.color(b.cat)).frame(width: 7, height: 7)
-                    Text(b.title).font(.subheadline.weight(isNow ? .bold : .regular)).lineLimit(1)
-                    Spacer(minLength: 0)
-                    if isNow { Countdown(start: s.currentStart, end: s.currentEnd).font(.caption2.weight(.bold)) }
+        VStack(alignment: .leading, spacing: 0) {
+            HStack(alignment: .firstTextBaseline) {
+                VStack(alignment: .leading, spacing: 1) {
+                    Text("Today").font(.system(size: 22, weight: .bold, design: .rounded))
+                    Text("\(s.weekday)\(s.label.isEmpty ? "" : " · \(s.label)")")
+                        .font(.caption).foregroundStyle(.white.opacity(0.6)).lineLimit(1)
                 }
-                .padding(.vertical, 2)
+                Spacer()
+                Text("\(remaining)")
+                    .font(.system(size: 34, weight: .bold, design: .rounded))
+                    .foregroundStyle(TT.accent)
+            }
+            .padding(.bottom, 8)
+
+            ForEach(Array(rows.enumerated()), id: \.element) { i, b in
+                let isNow = s.current == b
+                let done = s.doneStarts.contains(b.startMin)
+                HStack(alignment: .center, spacing: 10) {
+                    TickButton(date: s.date, block: b, done: done, size: 21, tint: s.color(b.cat))
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(b.title)
+                            .font(.system(size: 14, weight: isNow ? .semibold : .regular))
+                            .foregroundStyle(done ? .white.opacity(0.45) : .white)
+                            .lineLimit(1)
+                        HStack(spacing: 4) {
+                            Text("\(TT.clock(b.startMin)) – \(TT.clock(b.endMin))")
+                            if isNow {
+                                Text("·")
+                                Countdown(start: s.currentStart, end: s.currentEnd)
+                                Text("left")
+                            }
+                        }
+                        .font(.system(size: 11, weight: isNow ? .semibold : .regular))
+                        .foregroundStyle(isNow ? TT.accent : .white.opacity(0.55))
+                        .lineLimit(1)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(.vertical, 4)
+                if i < rows.count - 1 {
+                    Rectangle().fill(.white.opacity(0.1)).frame(height: 0.5).padding(.leading, 31)
+                }
             }
             Spacer(minLength: 0)
+            if s.tasks.filter({ $0.endMin > (s.current?.startMin ?? 0) }).count > maxRows {
+                Text("More in the app").font(.caption2).foregroundStyle(.white.opacity(0.5))
+            }
         }
     }
 }

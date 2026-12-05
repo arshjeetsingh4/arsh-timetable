@@ -145,7 +145,9 @@ struct ContentView: View {
             .tint(TT.accent)
         }
 
-        DialView(plan: store.plan, blocks: blocks, nowMinutes: nowMin, focus: focus)
+        DialView(plan: store.plan, blocks: blocks, nowMinutes: nowMin, focus: focus,
+                 now: isToday ? now : nil, picked: focusStart != nil)
+            .onTapGesture { focusStart = nil }
             .frame(maxWidth: 360)
             .frame(maxWidth: .infinity)
 
