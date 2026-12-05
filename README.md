@@ -1,32 +1,32 @@
-# Arsh's Timetable
+# arsh-timetable
 
-December 7–31, 2026 timetable with ticks that stay in sync between the iPhone app, its widgets, and Claude.
+Arsh's December 2026 timetable (Dec 5–31) with ticks that stay in sync between the iPhone app, its widgets and Claude.
 
-- **Server (Vercel + Neon):** `app/` — `/api/ticks`, `/api/plan`, and a Claude connector at `/api/mcp/<APP_TOKEN>`.
-- **iPhone app + widgets:** `ios/` — SwiftUI app with a 24-hour dial, home-screen and lock-screen widgets that flip at every time block and let you tick from the widget.
-- **Plan:** `shared/plan.json` — one file used by the server, the app and the widgets.
+## Folders
 
-## Settings
+| Folder | What it is |
+|---|---|
+| `app/` | Sync server (Next.js on Vercel): `/api/ticks`, `/api/plan`, and the Claude connector at `/api/mcp/<APP_TOKEN>` |
+| `lib/` | Server helpers: database, plan, key check |
+| `shared/plan.json` | The timetable itself, one file used by the server, the app and the widgets |
+| `ios/` | iPhone app (SwiftUI) and widgets (WidgetKit); `project.yml` builds the Xcode project with XcodeGen |
+| `.github/workflows/ios-build.yml` | Checks that the iPhone app still compiles on every change |
 
-Server address: `https://arsh-timetable.vercel.app` (set in `.github/workflows/ios.yml`).
+## Hosting
 
-
-| Where | Name | Value |
-|---|---|---|
-| Vercel → Environment Variables | `APP_TOKEN` | your private app key |
-
-Neon is added from the Vercel project's **Storage** tab; it sets `DATABASE_URL` by itself. The `ticks` table is created on first use.
-
-## Install on iPhone
-
-In AltStore or SideStore, add this source:
-
-`https://github.com/arshjeetsingh4/arsh-timetable/releases/latest/download/source.json`
-
-Then install **Timetable** from it. On first open, paste your app key (it is never built into the app file, so this public repo holds no secrets). With a free Apple ID the app must be refreshed every 7 days.
+| Service | Name |
+|---|---|
+| Vercel project | `arsh-timetable` — https://arsh-timetable.vercel.app |
+| Database (Neon, via Vercel) | `arsh-timetable-db` — connected with the `DATABASE` prefix (`DATABASE_URL`) |
+| Server key | Vercel environment variable `APP_TOKEN` (never stored in this repo) |
 
 ## Claude
 
-Add a custom connector in Claude with the URL `https://<your-app>.vercel.app/api/mcp/<APP_TOKEN>`. Tools: `get_day`, `get_progress`, `set_tick`.
+Custom connector named **Timetable**: `https://arsh-timetable.vercel.app/api/mcp/<APP_TOKEN>`. Tools: `get_day`, `get_progress`, `set_tick`.
 
-Reference for the sideloading setup: [ryanbr/noop](https://github.com/ryanbr/noop) (used as a pattern only; no code copied).
+## iPhone (next step: Xcode)
+
+1. Install Xcode from the Mac App Store, then `brew install xcodegen`.
+2. In `ios/`, run `xcodegen generate` and open `Timetable.xcodeproj`.
+3. Pick your Apple ID team under Signing for both targets, plug in the iPhone, press Run.
+4. On first open, paste the app key.

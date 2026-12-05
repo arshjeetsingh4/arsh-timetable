@@ -1,0 +1,41 @@
+name: iOS build check
+
+# Compiles the iPhone app and widgets on every change, so mistakes show up early.
+# Nothing is published: you install the app with Xcode on your Mac.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ios/**"
+      - "shared/**"
+      - ".github/workflows/ios-build.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build iPhone app
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate the Xcode project
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Build without signing
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/Timetable.xcodeproj -scheme Timetable \
+            -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath ios/build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            TT_API_BASE="https://arsh-timetable.vercel.app" TT_API_TOKEN="" \
+            build | tail -n 40
