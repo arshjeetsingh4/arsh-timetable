@@ -28,7 +28,7 @@ jobs:
 
       - name: Build (unsigned, AltStore and SideStore sign it on your phone)
         env:
-          TT_API_BASE: ${{ secrets.TT_API_BASE }}
+          TT_API_BASE: https://arsh-timetable.vercel.app
           TT_API_TOKEN: ${{ secrets.TT_API_TOKEN }}
         run: |
           set -o pipefail

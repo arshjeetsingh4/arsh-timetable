@@ -8,11 +8,13 @@ December 7–31, 2026 timetable with ticks that stay in sync between the iPhone 
 
 ## Settings
 
+Server address: `https://arsh-timetable.vercel.app` (set in `.github/workflows/ios.yml`).
+
+
 | Where | Name | Value |
 |---|---|---|
 | Vercel → Environment Variables | `APP_TOKEN` | your private app key |
 | GitHub → Settings → Secrets → Actions | `TT_API_TOKEN` | the same app key |
-| GitHub → Settings → Secrets → Actions | `TT_API_BASE` | your Vercel address, e.g. `https://arsh-timetable.vercel.app` |
 
 Neon is added from the Vercel project's **Storage** tab; it sets `DATABASE_URL` by itself. The `ticks` table is created on first use.
 
