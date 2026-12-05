@@ -1,0 +1,4857 @@
+{
+ "categories": {
+  "sleep": {
+   "name": "Sleep",
+   "color": "#3b4150"
+  },
+  "ready": {
+   "name": "Get ready",
+   "color": "#7b8494"
+  },
+  "faith": {
+   "name": "Bible & prayer",
+   "color": "#d9a21b"
+  },
+  "study": {
+   "name": "CELPIP",
+   "color": "#2563eb"
+  },
+  "gym": {
+   "name": "Gym",
+   "color": "#e5482e"
+  },
+  "work": {
+   "name": "Work",
+   "color": "#b3b9c3"
+  },
+  "home": {
+   "name": "Meals & home",
+   "color": "#78a02a"
+  },
+  "family": {
+   "name": "Mom",
+   "color": "#0f9e8e"
+  },
+  "create": {
+   "name": "Reels & content",
+   "color": "#d6336c"
+  },
+  "ai": {
+   "name": "AI & Claude",
+   "color": "#7c4dff"
+  },
+  "guitar": {
+   "name": "Guitar (optional)",
+   "color": "#c06a1e"
+  },
+  "free": {
+   "name": "Free time",
+   "color": "#8fc3d8"
+  }
+ },
+ "days": [
+  {
+   "date": "2026-12-07",
+   "weekday": "Monday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tuesday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Wednesday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "06:20",
+     "cat": "faith",
+     "title": "Long morning session",
+     "note": "60 minutes: a full chapter, journal, pray."
+    },
+    {
+     "start": "06:20",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP timed practice",
+     "note": "One full section under exam timing."
+    },
+    {
+     "start": "07:20",
+     "end": "07:35",
+     "cat": "ready",
+     "title": "Stretch",
+     "note": "Rest day from the gym. 15 minutes on the floor keeps you loose."
+    },
+    {
+     "start": "07:35",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Shower, get ready, cold coffee, breakfast",
+     "note": ""
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:45",
+     "cat": "home",
+     "title": "Mid-week cook",
+     "note": "Fresh batch for Thursday and Friday, plus tonight's dinner."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "ai",
+     "title": "One AI lesson",
+     "note": "25 minutes of an Anthropic Academy course."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "Thursday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Friday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "06:20",
+     "cat": "faith",
+     "title": "Long morning session",
+     "note": "60 minutes: a full chapter, journal, pray."
+    },
+    {
+     "start": "06:20",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP timed practice",
+     "note": "One full section under exam timing."
+    },
+    {
+     "start": "07:20",
+     "end": "07:35",
+     "cat": "ready",
+     "title": "Stretch",
+     "note": "Rest day from the gym. 15 minutes on the floor keeps you loose."
+    },
+    {
+     "start": "07:35",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Shower, get ready, cold coffee, breakfast",
+     "note": ""
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and eat, YouTube on",
+     "note": "75 minutes. No lunch to pack tonight."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "create",
+     "title": "Write next week's reel",
+     "note": "Hook, script and shot list for Arjesov."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "23:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": "Scroll, relax. Friday reward."
+    },
+    {
+     "start": "23:30",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 6:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "Saturday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Weekends stay close to weekday time."
+    },
+    {
+     "start": "06:05",
+     "end": "07:05",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "60 minutes."
+    },
+    {
+     "start": "07:05",
+     "end": "07:35",
+     "cat": "study",
+     "title": "CELPIP vocabulary",
+     "note": "30 minutes of new words with your coffee."
+    },
+    {
+     "start": "07:35",
+     "end": "08:20",
+     "cat": "ready",
+     "title": "Breakfast, slow morning",
+     "note": ""
+    },
+    {
+     "start": "08:20",
+     "end": "09:50",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 8:20, train 8:35 to 9:35."
+    },
+    {
+     "start": "09:50",
+     "end": "10:20",
+     "cat": "ready",
+     "title": "Shower",
+     "note": ""
+    },
+    {
+     "start": "10:20",
+     "end": "12:20",
+     "cat": "study",
+     "title": "CELPIP mock test",
+     "note": "Two sections under real timing, then mark them."
+    },
+    {
+     "start": "12:20",
+     "end": "13:00",
+     "cat": "home",
+     "title": "Lunch",
+     "note": ""
+    },
+    {
+     "start": "13:00",
+     "end": "14:15",
+     "cat": "create",
+     "title": "Shoot this week's reel",
+     "note": "Use daylight: it is dark before 5 in December."
+    },
+    {
+     "start": "14:15",
+     "end": "15:00",
+     "cat": "home",
+     "title": "Groceries",
+     "note": ""
+    },
+    {
+     "start": "15:00",
+     "end": "17:30",
+     "cat": "home",
+     "title": "Big batch cook for the week",
+     "note": "Make the base for Sunday to Wednesday: curry, dal, rice, chopped veg. Weeknight cooking then fits in 75 minutes."
+    },
+    {
+     "start": "17:30",
+     "end": "18:00",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": "30 minutes of a beginner YouTube lesson. Skip it guilt-free."
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": "Friends, rest, nothing."
+    },
+    {
+     "start": "19:00",
+     "end": "19:45",
+     "cat": "home",
+     "title": "Dinner",
+     "note": "Fresh from today's batch."
+    },
+    {
+     "start": "19:45",
+     "end": "20:45",
+     "cat": "create",
+     "title": "Edit the reel",
+     "note": "CapCut. Schedule it for Sunday."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:00",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": ""
+    },
+    {
+     "start": "22:00",
+     "end": "23:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": "A movie, friends, scrolling."
+    },
+    {
+     "start": "23:30",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 6:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Sunday",
+   "label": "",
+   "week": "Week 1: focus on your two weakest skills",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Weekends stay close to weekday time."
+    },
+    {
+     "start": "06:05",
+     "end": "07:05",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "60 minutes. Prepare your heart for church."
+    },
+    {
+     "start": "07:05",
+     "end": "08:35",
+     "cat": "study",
+     "title": "CELPIP speaking and writing",
+     "note": "Record the 8 speaking tasks, replay, redo. Then one writing task."
+    },
+    {
+     "start": "08:35",
+     "end": "09:40",
+     "cat": "ready",
+     "title": "Breakfast and get ready",
+     "note": ""
+    },
+    {
+     "start": "09:40",
+     "end": "10:00",
+     "cat": "faith",
+     "title": "Drive to church",
+     "note": ""
+    },
+    {
+     "start": "10:00",
+     "end": "15:00",
+     "cat": "faith",
+     "title": "Church",
+     "note": ""
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "cat": "home",
+     "title": "Drive home, late lunch, short nap",
+     "note": "20 minute nap at most."
+    },
+    {
+     "start": "16:00",
+     "end": "17:00",
+     "cat": "ai",
+     "title": "Anthropic Academy course",
+     "note": "One lesson. Free certificate at the end of each course."
+    },
+    {
+     "start": "17:00",
+     "end": "17:30",
+     "cat": "create",
+     "title": "Post the reel",
+     "note": "Caption, cover, hashtags. Reply to every comment."
+    },
+    {
+     "start": "17:30",
+     "end": "18:00",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": "Practise what you learned on Saturday. No pressure."
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "19:45",
+     "cat": "home",
+     "title": "Dinner",
+     "note": "From yesterday's batch."
+    },
+    {
+     "start": "19:45",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Weekly reset",
+     "note": "15 minutes planning the week, iron clothes, tidy up."
+    },
+    {
+     "start": "20:15",
+     "end": "20:45",
+     "cat": "ai",
+     "title": "Practice with Claude",
+     "note": "Build one small thing from today's lesson."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "free",
+     "title": "Wind down",
+     "note": "Read or relax. Nothing new to start."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep for Monday",
+     "note": "Gym clothes out. Big week."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Monday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tuesday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Wednesday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "06:20",
+     "cat": "faith",
+     "title": "Long morning session",
+     "note": "60 minutes: a full chapter, journal, pray."
+    },
+    {
+     "start": "06:20",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP timed practice",
+     "note": "One full section under exam timing."
+    },
+    {
+     "start": "07:20",
+     "end": "07:35",
+     "cat": "ready",
+     "title": "Stretch",
+     "note": "Rest day from the gym. 15 minutes on the floor keeps you loose."
+    },
+    {
+     "start": "07:35",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Shower, get ready, cold coffee, breakfast",
+     "note": ""
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:45",
+     "cat": "home",
+     "title": "Mid-week cook",
+     "note": "Fresh batch for Thursday and Friday, plus tonight's dinner."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "ai",
+     "title": "One AI lesson",
+     "note": "25 minutes of an Anthropic Academy course."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Thursday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Friday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "06:20",
+     "cat": "faith",
+     "title": "Long morning session",
+     "note": "60 minutes: a full chapter, journal, pray."
+    },
+    {
+     "start": "06:20",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP timed practice",
+     "note": "One full section under exam timing."
+    },
+    {
+     "start": "07:20",
+     "end": "07:35",
+     "cat": "ready",
+     "title": "Stretch",
+     "note": "Rest day from the gym. 15 minutes on the floor keeps you loose."
+    },
+    {
+     "start": "07:35",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Shower, get ready, cold coffee, breakfast",
+     "note": ""
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and eat, YouTube on",
+     "note": "75 minutes. No lunch to pack tonight."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "create",
+     "title": "Write next week's reel",
+     "note": "Hook, script and shot list for Arjesov."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "23:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": "Scroll, relax. Friday reward."
+    },
+    {
+     "start": "23:30",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 6:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Saturday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Weekends stay close to weekday time."
+    },
+    {
+     "start": "06:05",
+     "end": "07:05",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "60 minutes."
+    },
+    {
+     "start": "07:05",
+     "end": "07:35",
+     "cat": "study",
+     "title": "CELPIP vocabulary",
+     "note": "30 minutes of new words with your coffee."
+    },
+    {
+     "start": "07:35",
+     "end": "08:20",
+     "cat": "ready",
+     "title": "Breakfast, slow morning",
+     "note": ""
+    },
+    {
+     "start": "08:20",
+     "end": "09:50",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 8:20, train 8:35 to 9:35."
+    },
+    {
+     "start": "09:50",
+     "end": "10:20",
+     "cat": "ready",
+     "title": "Shower",
+     "note": ""
+    },
+    {
+     "start": "10:20",
+     "end": "12:20",
+     "cat": "study",
+     "title": "CELPIP mock test",
+     "note": "Two sections under real timing, then mark them."
+    },
+    {
+     "start": "12:20",
+     "end": "13:00",
+     "cat": "home",
+     "title": "Lunch",
+     "note": ""
+    },
+    {
+     "start": "13:00",
+     "end": "14:15",
+     "cat": "create",
+     "title": "Shoot this week's reel",
+     "note": "Use daylight: it is dark before 5 in December."
+    },
+    {
+     "start": "14:15",
+     "end": "15:00",
+     "cat": "home",
+     "title": "Groceries",
+     "note": ""
+    },
+    {
+     "start": "15:00",
+     "end": "17:30",
+     "cat": "home",
+     "title": "Big batch cook for the week",
+     "note": "Make the base for Sunday to Wednesday: curry, dal, rice, chopped veg. Weeknight cooking then fits in 75 minutes."
+    },
+    {
+     "start": "17:30",
+     "end": "18:00",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": "30 minutes of a beginner YouTube lesson. Skip it guilt-free."
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": "Friends, rest, nothing."
+    },
+    {
+     "start": "19:00",
+     "end": "19:45",
+     "cat": "home",
+     "title": "Dinner",
+     "note": "Fresh from today's batch."
+    },
+    {
+     "start": "19:45",
+     "end": "20:45",
+     "cat": "create",
+     "title": "Edit the reel",
+     "note": "CapCut. Schedule it for Sunday."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:00",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": ""
+    },
+    {
+     "start": "22:00",
+     "end": "23:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": "A movie, friends, scrolling."
+    },
+    {
+     "start": "23:30",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 6:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sunday",
+   "label": "",
+   "week": "Week 2: writing and speaking templates",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Weekends stay close to weekday time."
+    },
+    {
+     "start": "06:05",
+     "end": "07:05",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "60 minutes. Prepare your heart for church."
+    },
+    {
+     "start": "07:05",
+     "end": "08:35",
+     "cat": "study",
+     "title": "CELPIP speaking and writing",
+     "note": "Record the 8 speaking tasks, replay, redo. Then one writing task."
+    },
+    {
+     "start": "08:35",
+     "end": "09:40",
+     "cat": "ready",
+     "title": "Breakfast and get ready",
+     "note": ""
+    },
+    {
+     "start": "09:40",
+     "end": "10:00",
+     "cat": "faith",
+     "title": "Drive to church",
+     "note": ""
+    },
+    {
+     "start": "10:00",
+     "end": "15:00",
+     "cat": "faith",
+     "title": "Church",
+     "note": ""
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "cat": "home",
+     "title": "Drive home, late lunch, short nap",
+     "note": "20 minute nap at most."
+    },
+    {
+     "start": "16:00",
+     "end": "17:00",
+     "cat": "ai",
+     "title": "Anthropic Academy course",
+     "note": "One lesson. Free certificate at the end of each course."
+    },
+    {
+     "start": "17:00",
+     "end": "17:30",
+     "cat": "create",
+     "title": "Post the reel",
+     "note": "Caption, cover, hashtags. Reply to every comment."
+    },
+    {
+     "start": "17:30",
+     "end": "18:00",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": "Practise what you learned on Saturday. No pressure."
+    },
+    {
+     "start": "18:00",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "19:45",
+     "cat": "home",
+     "title": "Dinner",
+     "note": "From yesterday's batch."
+    },
+    {
+     "start": "19:45",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Weekly reset",
+     "note": "15 minutes planning the week, iron clothes, tidy up."
+    },
+    {
+     "start": "20:15",
+     "end": "20:45",
+     "cat": "ai",
+     "title": "Practice with Claude",
+     "note": "Build one small thing from today's lesson."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "free",
+     "title": "Wind down",
+     "note": "Read or relax. Nothing new to start."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep for Monday",
+     "note": "Gym clothes out. Big week."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Monday",
+   "label": "",
+   "week": "Week 3: timed practice",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tuesday",
+   "label": "",
+   "week": "Week 3: timed practice",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "05:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "30 minutes: one chapter, then pray."
+    },
+    {
+     "start": "05:50",
+     "end": "07:25",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 5:55, train 6:10 to 7:10, home by 7:25."
+    },
+    {
+     "start": "07:25",
+     "end": "08:00",
+     "cat": "ready",
+     "title": "Shower and get dressed",
+     "note": ""
+    },
+    {
+     "start": "08:00",
+     "end": "08:40",
+     "cat": "study",
+     "title": "Cold coffee, breakfast and CELPIP",
+     "note": "30 minutes of reading practice or new vocabulary while you eat."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes: cook from the weekend base, eat, pack, clean up. YouTube allowed while you eat."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "study",
+     "title": "CELPIP deep work",
+     "note": "35 minutes on writing or speaking. Weakest skill first."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "study",
+     "title": "CELPIP review",
+     "note": "25 minutes: today's mistakes and new words. Light, no new topics."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": {
+    "label": "Too cold this morning? Evening gym version",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "05:15",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "05:15",
+      "end": "05:20",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Water, wash face. No phone yet."
+     },
+     {
+      "start": "05:20",
+      "end": "06:20",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes: reading, journal, prayer."
+     },
+     {
+      "start": "06:20",
+      "end": "07:35",
+      "cat": "study",
+      "title": "CELPIP timed practice",
+      "note": "75 minutes: one full section, then check your answers."
+     },
+     {
+      "start": "07:35",
+      "end": "08:40",
+      "cat": "ready",
+      "title": "Shower, get ready, cold coffee, breakfast",
+      "note": ""
+     },
+     {
+      "start": "08:40",
+      "end": "09:00",
+      "cat": "faith",
+      "title": "Drive to work with the audio Bible",
+      "note": "One chapter on the way in."
+     },
+     {
+      "start": "09:00",
+      "end": "18:30",
+      "cat": "work",
+      "title": "Work",
+      "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+     },
+     {
+      "start": "18:30",
+      "end": "18:50",
+      "cat": "study",
+      "title": "Drive home with an English podcast",
+      "note": "Free listening practice for the exam."
+     },
+     {
+      "start": "18:50",
+      "end": "19:00",
+      "cat": "ready",
+      "title": "Change into gym clothes",
+      "note": "Bag is already packed from last night."
+     },
+     {
+      "start": "19:00",
+      "end": "20:30",
+      "cat": "gym",
+      "title": "Gym (evening)",
+      "note": "Leave 7:00, train 7:15 to 8:15, home by 8:30."
+     },
+     {
+      "start": "20:30",
+      "end": "20:50",
+      "cat": "ready",
+      "title": "Shower, put dinner on",
+      "note": "Start something simple, like rice or a curry from the base, so it cooks during the call."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:30",
+      "cat": "home",
+      "title": "Dinner and pack tomorrow's lunch",
+      "note": "60 minutes. Later dinner on evening gym days."
+     },
+     {
+      "start": "22:30",
+      "end": "22:45",
+      "cat": "faith",
+      "title": "Short night prayer",
+      "note": "You had the long session this morning. Lay gym clothes out."
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "6.5 hours until 5:15."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wednesday",
+   "label": "",
+   "week": "Week 3: timed practice",
+   "light": false,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "05:15",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "05:15",
+     "end": "05:20",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Water, wash face. No phone yet."
+    },
+    {
+     "start": "05:20",
+     "end": "06:20",
+     "cat": "faith",
+     "title": "Long morning session",
+     "note": "60 minutes: a full chapter, journal, pray."
+    },
+    {
+     "start": "06:20",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP timed practice",
+     "note": "One full section under exam timing."
+    },
+    {
+     "start": "07:20",
+     "end": "07:35",
+     "cat": "ready",
+     "title": "Stretch",
+     "note": "Rest day from the gym. 15 minutes on the floor keeps you loose."
+    },
+    {
+     "start": "07:35",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Shower, get ready, cold coffee, breakfast",
+     "note": ""
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "study",
+     "title": "Drive home with an English podcast",
+     "note": "Free listening practice for the exam."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": "Comfortable clothes on, then straight to the kitchen."
+    },
+    {
+     "start": "19:00",
+     "end": "20:45",
+     "cat": "home",
+     "title": "Mid-week cook",
+     "note": "Fresh batch for Thursday and Friday, plus tonight's dinner."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "ai",
+     "title": "One AI lesson",
+     "note": "25 minutes of an Anthropic Academy course."
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": "Gym clothes out, bag packed, lunch in the fridge, phone charging across the room."
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "6.5 hours until 5:15."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thursday",
+   "label": "Christmas Eve",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "45 minutes later than usual. Holiday week."
+    },
+    {
+     "start": "06:05",
+     "end": "06:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "45 minutes, unhurried."
+    },
+    {
+     "start": "06:50",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes: vocabulary or one short task. That is all."
+    },
+    {
+     "start": "07:20",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Slow morning",
+     "note": "Shower, cold coffee, a proper breakfast."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "free",
+     "title": "Drive home with music",
+     "note": "Holiday week. Your ears get a break too."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Christmas Eve dinner",
+     "note": "Cook something special, or eat with friends."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "faith",
+     "title": "Christmas Eve reading",
+     "note": "Read Luke 1 and 2 slowly."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "23:00",
+     "cat": "free",
+     "title": "Christmas Eve",
+     "note": "A church service if yours has one, friends, or a quiet night."
+    },
+    {
+     "start": "23:00",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "Sleep in tomorrow: up at 7:30."
+    }
+   ],
+   "alt": {
+    "label": "Day off work? Use the day-off plan",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "07:00",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "07:00",
+      "end": "07:05",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Day off. A little sleep-in."
+     },
+     {
+      "start": "07:05",
+      "end": "08:05",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes."
+     },
+     {
+      "start": "08:05",
+      "end": "08:45",
+      "cat": "ready",
+      "title": "Breakfast and coffee",
+      "note": ""
+     },
+     {
+      "start": "08:45",
+      "end": "10:15",
+      "cat": "gym",
+      "title": "Gym or a long walk",
+      "note": "Leave 8:45, move 9:00 to 10:00. Light is fine."
+     },
+     {
+      "start": "10:15",
+      "end": "10:45",
+      "cat": "ready",
+      "title": "Shower",
+      "note": ""
+     },
+     {
+      "start": "10:45",
+      "end": "11:15",
+      "cat": "study",
+      "title": "CELPIP, light",
+      "note": "30 minutes."
+     },
+     {
+      "start": "11:15",
+      "end": "12:30",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "12:30",
+      "end": "13:15",
+      "cat": "home",
+      "title": "Lunch",
+      "note": ""
+     },
+     {
+      "start": "13:15",
+      "end": "14:00",
+      "cat": "ai",
+      "title": "AI lesson, light",
+      "note": "One short Anthropic Academy lesson."
+     },
+     {
+      "start": "14:00",
+      "end": "17:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": "Friends, a walk, a movie."
+     },
+     {
+      "start": "17:00",
+      "end": "17:30",
+      "cat": "guitar",
+      "title": "Guitar, if you feel like it",
+      "note": ""
+     },
+     {
+      "start": "17:30",
+      "end": "19:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "19:00",
+      "end": "20:15",
+      "cat": "home",
+      "title": "Christmas Eve dinner",
+      "note": "Cook something special, or eat with friends."
+     },
+     {
+      "start": "20:15",
+      "end": "20:50",
+      "cat": "faith",
+      "title": "Christmas Eve reading",
+      "note": "Read Luke 1 and 2 slowly."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "23:00",
+      "cat": "free",
+      "title": "Christmas Eve",
+      "note": "A church service if yours has one, friends, or a quiet night."
+     },
+     {
+      "start": "23:00",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "Sleep in tomorrow: up at 7:30."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Friday",
+   "label": "Christmas Day",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "07:30",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "07:30",
+     "end": "07:35",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Merry Christmas."
+    },
+    {
+     "start": "07:35",
+     "end": "08:35",
+     "cat": "faith",
+     "title": "Christmas morning with God",
+     "note": "Read Luke 2, pray, give thanks for this year."
+    },
+    {
+     "start": "08:35",
+     "end": "09:30",
+     "cat": "ready",
+     "title": "Slow breakfast",
+     "note": ""
+    },
+    {
+     "start": "09:30",
+     "end": "15:00",
+     "cat": "free",
+     "title": "Christmas day",
+     "note": "Church if there is a Christmas service, then friends and celebration. No study, no gym."
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "cat": "free",
+     "title": "Rest or a nap",
+     "note": ""
+    },
+    {
+     "start": "16:00",
+     "end": "16:30",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": "A Christmas song is a fun first goal."
+    },
+    {
+     "start": "16:30",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": "Call family and friends, watch a movie."
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Christmas dinner",
+     "note": ""
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:00",
+     "cat": "faith",
+     "title": "Evening prayer",
+     "note": "Thank God for the day."
+    },
+    {
+     "start": "22:00",
+     "end": "23:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "23:30",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "Up at 7:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Saturday",
+   "label": "Boxing Day",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "07:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "07:00",
+     "end": "07:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "Boxing Day."
+    },
+    {
+     "start": "07:05",
+     "end": "08:05",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "60 minutes."
+    },
+    {
+     "start": "08:05",
+     "end": "08:45",
+     "cat": "ready",
+     "title": "Breakfast and coffee",
+     "note": ""
+    },
+    {
+     "start": "08:45",
+     "end": "10:15",
+     "cat": "gym",
+     "title": "Gym",
+     "note": "Leave 8:45, train 9:00 to 10:00."
+    },
+    {
+     "start": "10:15",
+     "end": "10:45",
+     "cat": "ready",
+     "title": "Shower",
+     "note": ""
+    },
+    {
+     "start": "10:45",
+     "end": "11:15",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes. No mock test this week."
+    },
+    {
+     "start": "11:15",
+     "end": "12:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": "Boxing Day sales, if you need anything."
+    },
+    {
+     "start": "12:30",
+     "end": "13:15",
+     "cat": "home",
+     "title": "Lunch",
+     "note": ""
+    },
+    {
+     "start": "13:15",
+     "end": "14:15",
+     "cat": "create",
+     "title": "Shoot this week's reel",
+     "note": "Holiday content: your desk setup, your favourite tech of 2026."
+    },
+    {
+     "start": "14:15",
+     "end": "15:00",
+     "cat": "home",
+     "title": "Groceries",
+     "note": ""
+    },
+    {
+     "start": "15:00",
+     "end": "17:00",
+     "cat": "home",
+     "title": "Smaller batch cook",
+     "note": "Base for Sunday to Tuesday."
+    },
+    {
+     "start": "17:00",
+     "end": "17:30",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": ""
+    },
+    {
+     "start": "17:30",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "19:45",
+     "cat": "home",
+     "title": "Dinner",
+     "note": ""
+    },
+    {
+     "start": "19:45",
+     "end": "20:45",
+     "cat": "create",
+     "title": "Edit the reel",
+     "note": "Post it Sunday."
+    },
+    {
+     "start": "20:45",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Short break, water",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:00",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": ""
+    },
+    {
+     "start": "22:00",
+     "end": "23:30",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "23:30",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "Up at 7:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sunday",
+   "label": "",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "07:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "07:00",
+     "end": "07:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": ""
+    },
+    {
+     "start": "07:05",
+     "end": "08:05",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "60 minutes. Prepare your heart for church."
+    },
+    {
+     "start": "08:05",
+     "end": "08:35",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes of speaking practice."
+    },
+    {
+     "start": "08:35",
+     "end": "09:40",
+     "cat": "ready",
+     "title": "Breakfast and get ready",
+     "note": ""
+    },
+    {
+     "start": "09:40",
+     "end": "10:00",
+     "cat": "faith",
+     "title": "Drive to church",
+     "note": ""
+    },
+    {
+     "start": "10:00",
+     "end": "15:00",
+     "cat": "faith",
+     "title": "Church",
+     "note": ""
+    },
+    {
+     "start": "15:00",
+     "end": "16:00",
+     "cat": "home",
+     "title": "Drive home, late lunch, short nap",
+     "note": ""
+    },
+    {
+     "start": "16:00",
+     "end": "16:45",
+     "cat": "ai",
+     "title": "AI lesson, light",
+     "note": "One short Anthropic Academy lesson."
+    },
+    {
+     "start": "16:45",
+     "end": "17:15",
+     "cat": "create",
+     "title": "Post the reel",
+     "note": "Caption, cover, hashtags."
+    },
+    {
+     "start": "17:15",
+     "end": "17:45",
+     "cat": "guitar",
+     "title": "Guitar, if you feel like it",
+     "note": ""
+    },
+    {
+     "start": "17:45",
+     "end": "19:00",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "19:45",
+     "cat": "home",
+     "title": "Dinner",
+     "note": ""
+    },
+    {
+     "start": "19:45",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Weekly reset",
+     "note": "Plan the last four days of the year."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "free",
+     "title": "Wind down",
+     "note": ""
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep for Monday",
+     "note": ""
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "7 hours 15 until 6:00."
+    }
+   ],
+   "alt": null
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Monday",
+   "label": "",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "45 minutes later than usual. Holiday week."
+    },
+    {
+     "start": "06:05",
+     "end": "06:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "45 minutes, unhurried."
+    },
+    {
+     "start": "06:50",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes: vocabulary or one short task. That is all."
+    },
+    {
+     "start": "07:20",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Slow morning",
+     "note": "Shower, cold coffee, a proper breakfast."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "free",
+     "title": "Drive home with music",
+     "note": "Holiday week. Your ears get a break too."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change into gym clothes",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "20:30",
+     "cat": "gym",
+     "title": "Gym (evening)",
+     "note": "Leave 7:00, train 7:15 to 8:15. Lighter weights this week are fine."
+    },
+    {
+     "start": "20:30",
+     "end": "20:50",
+     "cat": "ready",
+     "title": "Shower, put dinner on",
+     "note": "Something simple that cooks during the call."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:30",
+     "cat": "home",
+     "title": "Dinner and pack tomorrow's lunch",
+     "note": ""
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "faith",
+     "title": "Short night prayer",
+     "note": ""
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "7 hours 15 until 6:00."
+    }
+   ],
+   "alt": {
+    "label": "Day off work? Use the day-off plan",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "07:00",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "07:00",
+      "end": "07:05",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Day off. A little sleep-in."
+     },
+     {
+      "start": "07:05",
+      "end": "08:05",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes."
+     },
+     {
+      "start": "08:05",
+      "end": "08:45",
+      "cat": "ready",
+      "title": "Breakfast and coffee",
+      "note": ""
+     },
+     {
+      "start": "08:45",
+      "end": "10:15",
+      "cat": "gym",
+      "title": "Gym or a long walk",
+      "note": "Leave 8:45, move 9:00 to 10:00. Light is fine."
+     },
+     {
+      "start": "10:15",
+      "end": "10:45",
+      "cat": "ready",
+      "title": "Shower",
+      "note": ""
+     },
+     {
+      "start": "10:45",
+      "end": "11:15",
+      "cat": "study",
+      "title": "CELPIP, light",
+      "note": "30 minutes."
+     },
+     {
+      "start": "11:15",
+      "end": "12:30",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "12:30",
+      "end": "13:15",
+      "cat": "home",
+      "title": "Lunch",
+      "note": ""
+     },
+     {
+      "start": "13:15",
+      "end": "14:00",
+      "cat": "ai",
+      "title": "AI lesson, light",
+      "note": "One short Anthropic Academy lesson."
+     },
+     {
+      "start": "14:00",
+      "end": "17:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": "Friends, a walk, a movie."
+     },
+     {
+      "start": "17:00",
+      "end": "17:30",
+      "cat": "guitar",
+      "title": "Guitar, if you feel like it",
+      "note": ""
+     },
+     {
+      "start": "17:30",
+      "end": "19:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "19:00",
+      "end": "20:15",
+      "cat": "home",
+      "title": "Cook dinner",
+      "note": ""
+     },
+     {
+      "start": "20:15",
+      "end": "20:50",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:05",
+      "cat": "faith",
+      "title": "Evening Bible and prayer",
+      "note": "Read, then pray through your day."
+     },
+     {
+      "start": "22:05",
+      "end": "22:45",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "Up at 6:00 if you work tomorrow."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tuesday",
+   "label": "",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "45 minutes later than usual. Holiday week."
+    },
+    {
+     "start": "06:05",
+     "end": "06:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "45 minutes, unhurried."
+    },
+    {
+     "start": "06:50",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes: vocabulary or one short task. That is all."
+    },
+    {
+     "start": "07:20",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Slow morning",
+     "note": "Shower, cold coffee, a proper breakfast."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "free",
+     "title": "Drive home with music",
+     "note": "Holiday week. Your ears get a break too."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Cook dinner and pack tomorrow's lunch",
+     "note": "75 minutes, no rush."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "free",
+     "title": "Free time",
+     "note": ""
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:05",
+     "cat": "faith",
+     "title": "Evening Bible and prayer",
+     "note": "Read, then pray through your day."
+    },
+    {
+     "start": "22:05",
+     "end": "22:30",
+     "cat": "free",
+     "title": "Wind down",
+     "note": ""
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "ready",
+     "title": "Prep tomorrow",
+     "note": ""
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "7 hours 15 until 6:00."
+    }
+   ],
+   "alt": {
+    "label": "Day off work? Use the day-off plan",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "07:00",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "07:00",
+      "end": "07:05",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Day off. A little sleep-in."
+     },
+     {
+      "start": "07:05",
+      "end": "08:05",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes."
+     },
+     {
+      "start": "08:05",
+      "end": "08:45",
+      "cat": "ready",
+      "title": "Breakfast and coffee",
+      "note": ""
+     },
+     {
+      "start": "08:45",
+      "end": "10:15",
+      "cat": "gym",
+      "title": "Gym or a long walk",
+      "note": "Leave 8:45, move 9:00 to 10:00. Light is fine."
+     },
+     {
+      "start": "10:15",
+      "end": "10:45",
+      "cat": "ready",
+      "title": "Shower",
+      "note": ""
+     },
+     {
+      "start": "10:45",
+      "end": "11:15",
+      "cat": "study",
+      "title": "CELPIP, light",
+      "note": "30 minutes."
+     },
+     {
+      "start": "11:15",
+      "end": "12:30",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "12:30",
+      "end": "13:15",
+      "cat": "home",
+      "title": "Lunch",
+      "note": ""
+     },
+     {
+      "start": "13:15",
+      "end": "14:00",
+      "cat": "ai",
+      "title": "AI lesson, light",
+      "note": "One short Anthropic Academy lesson."
+     },
+     {
+      "start": "14:00",
+      "end": "17:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": "Friends, a walk, a movie."
+     },
+     {
+      "start": "17:00",
+      "end": "17:30",
+      "cat": "guitar",
+      "title": "Guitar, if you feel like it",
+      "note": ""
+     },
+     {
+      "start": "17:30",
+      "end": "19:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "19:00",
+      "end": "20:15",
+      "cat": "home",
+      "title": "Cook dinner",
+      "note": ""
+     },
+     {
+      "start": "20:15",
+      "end": "20:50",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:05",
+      "cat": "faith",
+      "title": "Evening Bible and prayer",
+      "note": "Read, then pray through your day."
+     },
+     {
+      "start": "22:05",
+      "end": "22:45",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "Up at 6:00 if you work tomorrow."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Wednesday",
+   "label": "",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "45 minutes later than usual. Holiday week."
+    },
+    {
+     "start": "06:05",
+     "end": "06:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "45 minutes, unhurried."
+    },
+    {
+     "start": "06:50",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes: vocabulary or one short task. That is all."
+    },
+    {
+     "start": "07:20",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Slow morning",
+     "note": "Shower, cold coffee, a proper breakfast."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "free",
+     "title": "Drive home with music",
+     "note": "Holiday week. Your ears get a break too."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change into gym clothes",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "20:30",
+     "cat": "gym",
+     "title": "Gym (evening)",
+     "note": "Leave 7:00, train 7:15 to 8:15. Lighter weights this week are fine."
+    },
+    {
+     "start": "20:30",
+     "end": "20:50",
+     "cat": "ready",
+     "title": "Shower, put dinner on",
+     "note": "Something simple that cooks during the call."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "Full attention. This is the anchor of your evening."
+    },
+    {
+     "start": "21:30",
+     "end": "22:30",
+     "cat": "home",
+     "title": "Dinner and pack tomorrow's lunch",
+     "note": ""
+    },
+    {
+     "start": "22:30",
+     "end": "22:45",
+     "cat": "faith",
+     "title": "Short night prayer",
+     "note": ""
+    },
+    {
+     "start": "22:45",
+     "end": "24:00",
+     "cat": "sleep",
+     "title": "Lights out",
+     "note": "7 hours 15 until 6:00."
+    }
+   ],
+   "alt": {
+    "label": "Day off work? Use the day-off plan",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "07:00",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "07:00",
+      "end": "07:05",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Day off. A little sleep-in."
+     },
+     {
+      "start": "07:05",
+      "end": "08:05",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes."
+     },
+     {
+      "start": "08:05",
+      "end": "08:45",
+      "cat": "ready",
+      "title": "Breakfast and coffee",
+      "note": ""
+     },
+     {
+      "start": "08:45",
+      "end": "10:15",
+      "cat": "gym",
+      "title": "Gym or a long walk",
+      "note": "Leave 8:45, move 9:00 to 10:00. Light is fine."
+     },
+     {
+      "start": "10:15",
+      "end": "10:45",
+      "cat": "ready",
+      "title": "Shower",
+      "note": ""
+     },
+     {
+      "start": "10:45",
+      "end": "11:15",
+      "cat": "study",
+      "title": "CELPIP, light",
+      "note": "30 minutes."
+     },
+     {
+      "start": "11:15",
+      "end": "12:30",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "12:30",
+      "end": "13:15",
+      "cat": "home",
+      "title": "Lunch",
+      "note": ""
+     },
+     {
+      "start": "13:15",
+      "end": "14:00",
+      "cat": "ai",
+      "title": "AI lesson, light",
+      "note": "One short Anthropic Academy lesson."
+     },
+     {
+      "start": "14:00",
+      "end": "17:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": "Friends, a walk, a movie."
+     },
+     {
+      "start": "17:00",
+      "end": "17:30",
+      "cat": "guitar",
+      "title": "Guitar, if you feel like it",
+      "note": ""
+     },
+     {
+      "start": "17:30",
+      "end": "19:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "19:00",
+      "end": "20:15",
+      "cat": "home",
+      "title": "Cook dinner",
+      "note": ""
+     },
+     {
+      "start": "20:15",
+      "end": "20:50",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "Full attention. This is the anchor of your evening."
+     },
+     {
+      "start": "21:30",
+      "end": "22:05",
+      "cat": "faith",
+      "title": "Evening Bible and prayer",
+      "note": "Read, then pray through your day."
+     },
+     {
+      "start": "22:05",
+      "end": "22:45",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "22:45",
+      "end": "24:00",
+      "cat": "sleep",
+      "title": "Lights out",
+      "note": "Up at 6:00 if you work tomorrow."
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Thursday",
+   "label": "New Year's Eve",
+   "week": "Holiday week: keep it light",
+   "light": true,
+   "blocks": [
+    {
+     "start": "00:00",
+     "end": "06:00",
+     "cat": "sleep",
+     "title": "Sleep",
+     "note": ""
+    },
+    {
+     "start": "06:00",
+     "end": "06:05",
+     "cat": "ready",
+     "title": "Wake up",
+     "note": "45 minutes later than usual. Holiday week."
+    },
+    {
+     "start": "06:05",
+     "end": "06:50",
+     "cat": "faith",
+     "title": "Morning Bible and prayer",
+     "note": "45 minutes, unhurried."
+    },
+    {
+     "start": "06:50",
+     "end": "07:20",
+     "cat": "study",
+     "title": "CELPIP, light",
+     "note": "30 minutes: vocabulary or one short task. That is all."
+    },
+    {
+     "start": "07:20",
+     "end": "08:40",
+     "cat": "ready",
+     "title": "Slow morning",
+     "note": "Shower, cold coffee, a proper breakfast."
+    },
+    {
+     "start": "08:40",
+     "end": "09:00",
+     "cat": "faith",
+     "title": "Drive to work with the audio Bible",
+     "note": "One chapter on the way in."
+    },
+    {
+     "start": "09:00",
+     "end": "18:30",
+     "cat": "work",
+     "title": "Work",
+     "note": "At lunch: eat first, then 30 minutes of Bible reading and prayer on your phone."
+    },
+    {
+     "start": "18:30",
+     "end": "18:50",
+     "cat": "free",
+     "title": "Drive home with music",
+     "note": "Holiday week. Your ears get a break too."
+    },
+    {
+     "start": "18:50",
+     "end": "19:00",
+     "cat": "ready",
+     "title": "Change clothes",
+     "note": ""
+    },
+    {
+     "start": "19:00",
+     "end": "20:15",
+     "cat": "home",
+     "title": "Dinner",
+     "note": "Something you enjoy. Last dinner of the year."
+    },
+    {
+     "start": "20:15",
+     "end": "20:50",
+     "cat": "faith",
+     "title": "Look back at December",
+     "note": "Write down 3 wins and 1 thing to fix. Thank God for each."
+    },
+    {
+     "start": "20:50",
+     "end": "21:30",
+     "cat": "family",
+     "title": "Call Mom",
+     "note": "It is already New Year's morning in India. Be the first to wish her."
+    },
+    {
+     "start": "21:30",
+     "end": "24:00",
+     "cat": "free",
+     "title": "New Year's Eve",
+     "note": "A watch-night service at church if there is one, or friends. Walk into 2027 ready."
+    }
+   ],
+   "alt": {
+    "label": "Day off work? Use the day-off plan",
+    "blocks": [
+     {
+      "start": "00:00",
+      "end": "07:00",
+      "cat": "sleep",
+      "title": "Sleep",
+      "note": ""
+     },
+     {
+      "start": "07:00",
+      "end": "07:05",
+      "cat": "ready",
+      "title": "Wake up",
+      "note": "Day off. A little sleep-in."
+     },
+     {
+      "start": "07:05",
+      "end": "08:05",
+      "cat": "faith",
+      "title": "Morning Bible and prayer",
+      "note": "60 minutes."
+     },
+     {
+      "start": "08:05",
+      "end": "08:45",
+      "cat": "ready",
+      "title": "Breakfast and coffee",
+      "note": ""
+     },
+     {
+      "start": "08:45",
+      "end": "10:15",
+      "cat": "gym",
+      "title": "Gym or a long walk",
+      "note": "Leave 8:45, move 9:00 to 10:00. Light is fine."
+     },
+     {
+      "start": "10:15",
+      "end": "10:45",
+      "cat": "ready",
+      "title": "Shower",
+      "note": ""
+     },
+     {
+      "start": "10:45",
+      "end": "11:15",
+      "cat": "study",
+      "title": "CELPIP, light",
+      "note": "30 minutes."
+     },
+     {
+      "start": "11:15",
+      "end": "12:30",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "12:30",
+      "end": "13:15",
+      "cat": "home",
+      "title": "Lunch",
+      "note": ""
+     },
+     {
+      "start": "13:15",
+      "end": "14:00",
+      "cat": "ai",
+      "title": "AI lesson, light",
+      "note": "One short Anthropic Academy lesson."
+     },
+     {
+      "start": "14:00",
+      "end": "17:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": "Friends, a walk, a movie."
+     },
+     {
+      "start": "17:00",
+      "end": "17:30",
+      "cat": "guitar",
+      "title": "Guitar, if you feel like it",
+      "note": ""
+     },
+     {
+      "start": "17:30",
+      "end": "19:00",
+      "cat": "free",
+      "title": "Free time",
+      "note": ""
+     },
+     {
+      "start": "19:00",
+      "end": "20:15",
+      "cat": "home",
+      "title": "Dinner",
+      "note": "Something you enjoy. Last dinner of the year."
+     },
+     {
+      "start": "20:15",
+      "end": "20:50",
+      "cat": "faith",
+      "title": "Look back at December",
+      "note": "Write down 3 wins and 1 thing to fix. Thank God for each."
+     },
+     {
+      "start": "20:50",
+      "end": "21:30",
+      "cat": "family",
+      "title": "Call Mom",
+      "note": "It is already New Year's morning in India. Be the first to wish her."
+     },
+     {
+      "start": "21:30",
+      "end": "24:00",
+      "cat": "free",
+      "title": "New Year's Eve",
+      "note": "A watch-night service at church if there is one, or friends. Walk into 2027 ready."
+     }
+    ]
+   }
+  }
+ ]
+}

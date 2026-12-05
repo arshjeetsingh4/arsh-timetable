@@ -1,0 +1,64 @@
+name: Build iPhone app
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ios/**"
+      - "shared/**"
+      - ".github/workflows/ios.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen and ldid
+        run: brew install xcodegen ldid
+
+      - name: Generate the Xcode project
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Build (unsigned, AltStore and SideStore sign it on your phone)
+        env:
+          TT_API_BASE: ${{ secrets.TT_API_BASE }}
+          TT_API_TOKEN: ${{ secrets.TT_API_TOKEN }}
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/Timetable.xcodeproj -scheme Timetable \
+            -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath ios/build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            TT_API_BASE="$TT_API_BASE" TT_API_TOKEN="$TT_API_TOKEN" \
+            build | tail -n 80
+
+      - name: Package the .ipa
+        run: |
+          APP=ios/build/Build/Products/Release-iphoneos/Timetable.app
+          # Write the app-group entitlement into the binaries so AltStore/SideStore keep the widget sharing data with the app
+          ldid -Sios/Widget/TimetableWidget.entitlements "$APP/PlugIns/TimetableWidget.appex/TimetableWidget"
+          ldid -Sios/App/Timetable.entitlements "$APP/Timetable"
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry Timetable.ipa Payload
+          ls -lh Timetable.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Timetable-ipa
+          path: Timetable.ipa
+
+      - name: Publish a release with the .ipa
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="build-${{ github.run_number }}"
+          gh release create "$TAG" Timetable.ipa --title "Timetable build ${{ github.run_number }}" \
+            --notes "Open this .ipa on your iPhone and share it to AltStore or SideStore to install." --latest
