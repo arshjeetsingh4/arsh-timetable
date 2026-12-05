@@ -13,7 +13,7 @@ const TOOLS = [
     name: "get_day",
     title: "Get a day of the timetable",
     description:
-      "Shows Arsh's timetable for one date (December 7 to 31, 2026) with each time block and whether he ticked it done. " +
+      "Shows Arsh's timetable for one date (December 5 to 31, 2026; Dec 5–6 are the prep weekend, Day 1 is Dec 7) with each time block and whether he ticked it done. " +
       "Defaults to today in Toronto. For today it also marks the block happening right now.",
     inputSchema: { type: "object", properties: { date: { type: "string", description: "YYYY-MM-DD. Leave out for today." } } },
   },
@@ -22,7 +22,7 @@ const TOOLS = [
     title: "Get progress over a date range",
     description:
       "Summarises how much of the timetable Arsh completed between two dates: per day (done out of total) and per area " +
-      "(Bible & prayer, CELPIP, gym, and so on) as hours done versus planned. Defaults to December 7 up to today.",
+      "(Bible & prayer, CELPIP, gym, and so on) as hours done versus planned. Defaults to the start of the plan up to today.",
     inputSchema: {
       type: "object",
       properties: {

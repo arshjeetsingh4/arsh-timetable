@@ -43,9 +43,16 @@ struct ContentView: View {
 
     private func header(now: Date) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text("Arsh's timetable")
-                .font(.system(size: 34, weight: .bold, design: .rounded))
-                .padding(.top, 8)
+            HStack(alignment: .firstTextBaseline) {
+                Text("Arsh's timetable")
+                    .font(.system(size: 30, weight: .bold, design: .rounded))
+                Spacer()
+                Text(now, format: .dateTime.hour().minute())
+                    .font(.system(size: 26, weight: .bold, design: .rounded))
+                    .monospacedDigit()
+                    .foregroundStyle(TT.accent)
+            }
+            .padding(.top, 8)
             Text(bannerText(now: now))
                 .font(.system(size: 17, weight: .bold, design: .rounded))
                 .padding(.horizontal, 12).padding(.vertical, 7)
@@ -62,13 +69,12 @@ struct ContentView: View {
     }
 
     private func bannerText(now: Date) -> String {
-        guard let first = store.plan.days.first?.date, let last = store.plan.days.last?.date else { return "" }
         let today = TT.dayString(now)
-        let left = TT.daysBetween(today, first)
+        let left = TT.daysBetween(today, "2026-12-07")
         if left > 1 { return "Day 1 is Monday, December 7. \(left) days to go." }
         if left == 1 { return "Day 1 is tomorrow. Clothes out, alarm set." }
-        if today > last { return "December done. Time to plan January." }
-        return "Day \(-left + 1) of \(store.plan.days.count)"
+        if let last = store.plan.days.last?.date, today > last { return "December done. Time to plan January." }
+        return "Day \(-left + 1) of 25"
     }
 
     // MARK: Date strip

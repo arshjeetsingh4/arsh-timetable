@@ -76,7 +76,7 @@ struct Provider: TimelineProvider {
         guard let first = plan.days.first?.date, let last = plan.days.last?.date else {
             return Entry(date: date, state: .after)
         }
-        if ds < first { return Entry(date: date, state: .before(days: TT.daysBetween(ds, first))) }
+        if ds < first { return Entry(date: date, state: .before(days: TT.daysBetween(ds, "2026-12-07"))) }
         if ds > last { return Entry(date: date, state: .after) }
         guard let day = plan.day(ds) else { return Entry(date: date, state: .after) }
 
